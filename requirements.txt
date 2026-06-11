@@ -1,0 +1,9 @@
+numpy
+pandas
+nltk
+scikit-learn
+beautifulsoup4
+requests
+matplotlib
+seaborn
+google-api-python-client
